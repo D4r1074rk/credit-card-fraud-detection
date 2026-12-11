@@ -169,6 +169,7 @@ As bibliotecas necessárias podem ser instaladas com:
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost shap
+pip install -r requirements.txt
 ```
 
 ---
